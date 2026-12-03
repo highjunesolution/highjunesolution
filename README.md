@@ -1,6 +1,6 @@
 <div align="center">
 
-![Jirayu — Web Application Developer and IT Application Support](./assets/profile-header.svg)
+![Jirayu — Web Application Developer and IT Engineer](./assets/profile-header.svg)
 
 ### Hi there, I'm Jirayu 👋
 
