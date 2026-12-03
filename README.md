@@ -11,7 +11,7 @@ and turn everyday challenges into reliable digital solutions.
 
 ## 👨‍💻 About Me
 
-I'm a **Web Application Developer and IT / Application Support professional** with experience in internal business applications, system troubleshooting, and process improvement.
+I'm a **Web Application Developer and IT Engineer** with experience in internal business applications, system troubleshooting, and process improvement.
 
 My work sits at the intersection of **software, infrastructure, and business operations**. I enjoy understanding real user problems, finding their root causes, and delivering solutions that are simple, useful, and maintainable.
 
